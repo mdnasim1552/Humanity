@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Causes List View - Humanity</title>
+    <meta name="description" content="Humanity - Nonprofit, Charity, NGO &amp; Fundraising HTML Template built with Bootstrap and jQuery">
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner-page">
+
+    <!-- ================= PRELOADER ================= -->
+    <div id="preloader"><div class="spinner"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+        <div class="top-bar d-none d-lg-block">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center">
+                    <a href="#" class="btn btn-theme btn-xs btn-donate-open">Donate</a>
+                    <span class="top-tagline">No One Has Ever Become Poor By Giving!</span>
+                </div>
+                <ul class="top-contact list-unstyled mb-0 d-flex align-items-center">
+                    <li><i class="fa-solid fa-phone-volume"></i> Phone: +1 (800) 123-4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> Email: info@humanity.org</li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle lang-toggle" data-bs-toggle="dropdown" aria-expanded="false">English</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">English</a></li>
+                            <li><a class="dropdown-item" href="#">Espa&ntilde;ol</a></li>
+                            <li><a class="dropdown-item" href="#">Fran&ccedil;ais</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <nav id="mainNav" class="navbar navbar-expand-lg main-nav">
+            <div class="container">
+            <a class="navbar-brand " href="index.html">
+                <svg class="logo-mark" viewBox="0 0 64 58" aria-hidden="true"><path d="M32 54 C14 41 4 31 4 18 C4 9 11 3 19 3 C25 3 29 6 32 10 C35 6 39 3 45 3 C53 3 60 9 60 18 C60 31 50 41 32 54 Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M32 40 C24 34 19 29 19 23 C19 19 22 16 26 16 C28.5 16 30.5 17.5 32 19.5 C33.5 17.5 35.5 16 38 16 C42 16 45 19 45 23 C45 29 40 34 32 40 Z" fill="currentColor"/></svg>
+                <span class="brand-text">Humanity<small>Be Human! Be Happy!</small></span>
+            </a>
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="toggler-bar"></span><span class="toggler-bar"></span><span class="toggler-bar"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">About Humanity</a></li>
+                            <li><a class="dropdown-item" href="team.html">Meet Our Team</a></li>
+                            <li><a class="dropdown-item" href="volunteer.html">Join As Volunteer</a></li>
+                            <li><a class="dropdown-item" href="faq.html">FAQ's</a></li>
+                            <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                            <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="causes.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Causes</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="causes.html">Causes Grid View</a></li>
+                            <li><a class="dropdown-item active" href="causes-list.html">Causes List View</a></li>
+                            <li><a class="dropdown-item" href="causes-sidebar.html">Causes With Sidebar</a></li>
+                            <li><a class="dropdown-item" href="cause-single.html">Single Causes</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="events.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Events</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="events.html">Events</a></li>
+                            <li><a class="dropdown-item" href="event-single.html">Event Single</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="gallery.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Gallery</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="gallery.html">Gallery Grid View</a></li>
+                            <li><a class="dropdown-item" href="gallery-fullwidth.html">Gallery Fullwidth</a></li>
+                            <li><a class="dropdown-item" href="gallery-text.html">Gallery With Text</a></li>
+                            <li><a class="dropdown-item" href="gallery-single.html">Single Gallery</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="shop.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="shop.html">Shop Products</a></li>
+                            <li><a class="dropdown-item" href="shop-single.html">Single Shop</a></li>
+                            <li><a class="dropdown-item" href="cart.html">Shopping Cart</a></li>
+                            <li><a class="dropdown-item" href="checkout.html">Checkout</a></li>
+                            <li><a class="dropdown-item" href="account.html">My Account</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="blog.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Blog</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="blog.html">Blog Grid View</a></li>
+                            <li><a class="dropdown-item" href="blog-sidebar.html">Blog With Sidebar</a></li>
+                            <li><a class="dropdown-item" href="blog-details.html">Single Post</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown mega">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Mega Menu</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="row g-4">
+                                <div class="col-lg-3">
+                                    <h6>Quick Links</h6>
+                                    <ul class="list-unstyled mega-links">
+                                        <li><a href="#" class="btn-donate-open">Donate Us</a></li>
+                                        <li><a href="shop.html">Shop Products</a></li>
+                                        <li><a href="404.html">404 Page</a></li>
+                                        <li><a href="about.html">About Us</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-4">
+                                    <h6>Upcoming Events</h6>
+                                    <a href="event-single.html" class="mega-event">
+                                        <img src="images/event-marathon.jpg" alt="">
+                                        <span class="me-body">
+                                            <strong>Run for Cancer People</strong>
+                                            <span><i class="fa-regular fa-calendar"></i> Started On: 08.00am</span>
+                                            <span><i class="fa-solid fa-location-dot"></i> Central Park, New York</span>
+                                        </span>
+                                    </a>
+                                </div>
+                                <div class="col-lg-5">
+                                    <h6>Latest News</h6>
+                                    <div class="mega-post">
+                                        <img src="images/volunteers-3.jpg" alt="">
+                                        <div><a href="blog-details.html">How Your Donations Built 50 New Schools</a><span>12 Dec 2026</span></div>
+                                    </div>
+                                    <div class="mega-post">
+                                        <img src="images/charity-1.jpg" alt="">
+                                        <div><a href="blog-details.html">10 Ways to Support Your Local Community</a><span>05 Dec 2026</span></div>
+                                    </div>
+                                    <div class="mega-post">
+                                        <img src="images/children-2.jpg" alt="">
+                                        <div><a href="blog-details.html">The Story of a Village That Found Water</a><span>28 Nov 2026</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="nav-tools list-unstyled">
+                    <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="#" aria-label="Google Plus"><i class="fa-brands fa-google-plus-g"></i></a></li>
+                    <li class="tools-sep"></li>
+                    <li class="search-wrap"><a href="#" class="search-open" aria-label="Search" aria-expanded="false"><i class="fa-solid fa-magnifying-glass"></i></a>
+                        <form class="search-drop" action="blog.html" role="search">
+                            <input type="search" name="search" placeholder="Search...." aria-label="Search the site">
+                            <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="page-banner">
+        <div class="banner-bg" data-bg="images/children-3.jpg"></div>
+        <div class="container">
+            <h1>Causes List View</h1>
+        </div>
+    </section>
+    <div class="breadcrumb-bar">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="causes.html">Causes</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Causes List View</li>
+                </ol>
+            </nav>
+            <a href="#" class="become-link" data-bs-toggle="modal" data-bs-target="#volunteerModal"><i class="fa-regular fa-heart"></i> Become a Volunteer</a>
+        </div>
+    </div>
+
+    <!-- ================= CAUSES ================= -->
+    <section id="causes" class="section">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <div class="cause-list-item reveal">
+                        <div class="cause-img">
+                            <img src="images/education-1.jpg" alt="Education for Poor Children">
+                            <div class="img-overlay"><a href="#" class="btn btn-outline-theme btn-donate-open" data-cause="Education for Poor Children">Donate Now</a></div>
+                        </div>
+                        <div class="cause-body">
+                            <h4><a href="cause-single.html">Education for Poor Children</a></h4>
+                            <p>Provide books, uniforms and teachers for children in rural village schools.</p>
+                            <div class="cause-progress" data-percent="75">
+                                <span class="pct-badge">75%</span>
+                                <div class="bar"><div class="fill"></div></div>
+                            </div>
+                            <div class="cause-meta">
+                                <span class="goal">Goal: $50,000</span>
+                                <span>Raised: $37,500</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cause-list-item reveal">
+                        <div class="cause-img">
+                            <img src="images/water-1.jpg" alt="Clean Water for Villages">
+                            <div class="img-overlay"><a href="#" class="btn btn-outline-theme btn-donate-open" data-cause="Clean Water for Villages">Donate Now</a></div>
+                        </div>
+                        <div class="cause-body">
+                            <h4><a href="cause-single.html">Clean Water for Villages</a></h4>
+                            <p>Build wells and filters so families have safe drinking water every day.</p>
+                            <div class="cause-progress" data-percent="58">
+                                <span class="pct-badge">58%</span>
+                                <div class="bar"><div class="fill"></div></div>
+                            </div>
+                            <div class="cause-meta">
+                                <span class="goal">Goal: $40,000</span>
+                                <span>Raised: $23,200</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cause-list-item reveal">
+                        <div class="cause-img">
+                            <img src="images/food-1.jpg" alt="Healthy Food for Hungry">
+                            <div class="img-overlay"><a href="#" class="btn btn-outline-theme btn-donate-open" data-cause="Healthy Food for Hungry">Donate Now</a></div>
+                        </div>
+                        <div class="cause-body">
+                            <h4><a href="cause-single.html">Healthy Food for Hungry</a></h4>
+                            <p>Deliver nutritious meals to families affected by famine and disasters.</p>
+                            <div class="cause-progress" data-percent="90">
+                                <span class="pct-badge">90%</span>
+                                <div class="bar"><div class="fill"></div></div>
+                            </div>
+                            <div class="cause-meta">
+                                <span class="goal">Goal: $30,000</span>
+                                <span>Raised: $27,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cause-list-item reveal">
+                        <div class="cause-img">
+                            <img src="images/volunteers-3.jpg" alt="Medical Care for Villages">
+                            <div class="img-overlay"><a href="#" class="btn btn-outline-theme btn-donate-open" data-cause="Medical Care for Villages">Donate Now</a></div>
+                        </div>
+                        <div class="cause-body">
+                            <h4><a href="cause-single.html">Medical Care for Villages</a></h4>
+                            <p>Fund mobile clinics, vaccines and medicine for remote communities.</p>
+                            <div class="cause-progress" data-percent="42">
+                                <span class="pct-badge">42%</span>
+                                <div class="bar"><div class="fill"></div></div>
+                            </div>
+                            <div class="cause-meta">
+                                <span class="goal">Goal: $40,000</span>
+                                <span>Raised: $16,800</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cause-list-item reveal">
+                        <div class="cause-img">
+                            <img src="images/charity-1.jpg" alt="Shelter for Homeless Families">
+                            <div class="img-overlay"><a href="#" class="btn btn-outline-theme btn-donate-open" data-cause="Shelter for Homeless Families">Donate Now</a></div>
+                        </div>
+                        <div class="cause-body">
+                            <h4><a href="cause-single.html">Shelter for Homeless Families</a></h4>
+                            <p>Build safe homes for families who lost everything in natural disasters.</p>
+                            <div class="cause-progress" data-percent="66">
+                                <span class="pct-badge">66%</span>
+                                <div class="bar"><div class="fill"></div></div>
+                            </div>
+                            <div class="cause-meta">
+                                <span class="goal">Goal: $50,000</span>
+                                <span>Raised: $33,000</span>
+                            </div>
+                        </div>
+                    </div>
+            <nav class="mt-5" aria-label="Page navigation">
+                <ul class="pagination theme-pagination justify-content-start">
+                    <li class="page-item"><a class="page-link" href="#" aria-label="Previous"><i class="fa-solid fa-angle-left"></i></a></li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#" aria-label="Next"><i class="fa-solid fa-angle-right"></i></a></li>
+                </ul>
+            </nav>
+                </div>
+                <div class="col-lg-4">
+                    <aside class="cause-sidebar">
+                        <div class="cs-widget reveal">
+                            <form class="cs-search" onsubmit="return false;">
+                                <input type="search" placeholder="Search...." aria-label="Search">
+                                <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                            </form>
+                        </div>
+                        <div class="cs-widget reveal">
+                            <h5 class="cs-title">Categories</h5>
+                            <ul class="list-unstyled cs-cats">
+                            <li><a href="causes.html">About Humanity <span>(8)</span></a></li>
+                            <li><a href="causes.html">Become a Volunteer <span>(5)</span></a></li>
+                            <li><a href="causes.html">How Can You Help? <span>(3)</span></a></li>
+                            <li><a href="causes.html">Customer Insights <span>(10)</span></a></li>
+                            <li><a href="causes.html">Safety &amp; Privacy <span>(4)</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="cs-widget reveal">
+                            <h5 class="cs-title">Popular Post</h5>
+                        <div class="mini-post">
+                            <img src="images/volunteers-3.jpg" alt="">
+                            <div><a href="blog-details.html">How Your Donations Built 50 New Schools</a><span>12 Dec 2026</span></div>
+                        </div>
+                        <div class="mini-post">
+                            <img src="images/charity-1.jpg" alt="">
+                            <div><a href="blog-details.html">10 Ways to Support Your Local Community</a><span>05 Dec 2026</span></div>
+                        </div>
+                        <div class="mini-post">
+                            <img src="images/children-2.jpg" alt="">
+                            <div><a href="blog-details.html">The Story of a Village That Found Water</a><span>28 Nov 2026</span></div>
+                        </div>
+                        </div>
+                        <div class="cs-widget reveal">
+                            <div class="cs-title-row">
+                                <h5 class="cs-title">Upcoming Events</h5>
+                                <div class="ev-arrows"><button type="button" class="ev-prev" aria-label="Previous event"><i class="fa-solid fa-angle-left"></i></button><button type="button" class="ev-next" aria-label="Next event"><i class="fa-solid fa-angle-right"></i></button></div>
+                            </div>
+                            <div class="ev-slider">
+                            <div class="ev-slide active">
+                                <img src="images/event-marathon.jpg" alt="Charity Marathon Run 2027">
+                                <div class="ev-body">
+                                    <h6><a href="events.html">Charity Marathon Run 2027</a></h6>
+                                    <span><i class="fa-regular fa-calendar"></i> Started On: 8:00 AM</span>
+                                    <span><i class="fa-solid fa-location-dot"></i> Central Park, New York</span>
+                                </div>
+                            </div>
+                            <div class="ev-slide">
+                                <img src="images/event-gala.jpg" alt="Annual Fundraising Gala Dinner">
+                                <div class="ev-body">
+                                    <h6><a href="events.html">Annual Fundraising Gala Dinner</a></h6>
+                                    <span><i class="fa-regular fa-calendar"></i> Started On: 7:00 PM</span>
+                                    <span><i class="fa-solid fa-location-dot"></i> Grand Hall, Chicago</span>
+                                </div>
+                            </div>
+                            <div class="ev-slide">
+                                <img src="images/event-workshop.jpg" alt="Volunteer Training Workshop">
+                                <div class="ev-body">
+                                    <h6><a href="events.html">Volunteer Training Workshop</a></h6>
+                                    <span><i class="fa-regular fa-calendar"></i> Started On: 10:00 AM</span>
+                                    <span><i class="fa-solid fa-location-dot"></i> Community Center, Boston</span>
+                                </div>
+                            </div>
+                            <div class="ev-slide">
+                                <img src="images/event-food-drive.jpg" alt="Community Food Drive">
+                                <div class="ev-body">
+                                    <h6><a href="events.html">Community Food Drive</a></h6>
+                                    <span><i class="fa-regular fa-calendar"></i> Started On: 9:00 AM</span>
+                                    <span><i class="fa-solid fa-location-dot"></i> Downtown Square, Miami</span>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="cs-widget reveal">
+                            <h5 class="cs-title">Follow On Facebook</h5>
+                            <div class="fb-box">
+                                <div class="fb-cover">
+                                    <div class="section-bg" data-bg="images/children-2.jpg"></div>
+                                    <div class="fb-page">
+                                        <span class="fb-logo"><svg class="logo-mark" viewBox="0 0 64 58" aria-hidden="true"><path d="M32 54 C14 41 4 31 4 18 C4 9 11 3 19 3 C25 3 29 6 32 10 C35 6 39 3 45 3 C53 3 60 9 60 18 C60 31 50 41 32 54 Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M32 40 C24 34 19 29 19 23 C19 19 22 16 26 16 C28.5 16 30.5 17.5 32 19.5 C33.5 17.5 35.5 16 38 16 C42 16 45 19 45 23 C45 29 40 34 32 40 Z" fill="currentColor"/></svg></span>
+                                        <div><strong>The Humanity</strong><small>890 likes</small></div>
+                                    </div>
+                                    <div class="fb-actions">
+                                        <a href="#"><i class="fa-brands fa-facebook"></i> Like page</a>
+                                        <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact us</a>
+                                    </div>
+                                </div>
+                                <div class="fb-friends">
+                                    <small>Be the first of your friends to like this</small>
+                                    <div><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <h5>About Us</h5>
+                    <p>We partner with communities in over 40 countries and have raised millions for food, education, clean water and medical care since 2001.</p>
+                    <a href="about.html" class="read-more">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+                <div class="col-md-6 col-lg-2">
+                    <h5>Useful Links</h5>
+                    <ul class="footer-links list-unstyled">
+                        <li><a href="about.html">About Our Humanity</a></li>
+                        <li><a href="causes.html">Recent Causes</a></li>
+                        <li><a href="volunteer.html">Our Volunteers</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="events.html">Upcoming Events</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <h5>Recent Post</h5>
+                    <ul class="footer-posts list-unstyled">
+                        <li><a href="blog-details.html">How Your Donations Built 50 New Schools</a><span>12 Dec 2026</span></li>
+                        <li><a href="blog-details.html">10 Ways to Support Your Local Community</a><span>05 Dec 2026</span></li>
+                        <li><a href="blog-details.html">The Story of a Village That Found Water</a><span>28 Nov 2026</span></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Get In Touch</h5>
+                    <ul class="footer-contact list-unstyled">
+                        <li><i class="fa-solid fa-location-arrow"></i><span><strong>Address:</strong> 245 Charity Ave, New York, NY 10001, USA</span></li>
+                        <li><i class="fa-solid fa-phone-volume"></i><span><strong>Phone:</strong> +1 (800) 123-4567</span></li>
+                        <li><i class="fa-solid fa-envelope"></i><span><strong>Email:</strong> info@humanity.org</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <p class="mb-0"><span>Copyrights &copy; 2026</span> All Rights Reserved. Powered by <span>Humanity</span></p>
+                <a href="#" data-bs-toggle="modal" data-bs-target="#volunteerModal">Join Us Now!</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-angle-up"></i></a>
+
+    <!-- ================= SEARCH OVERLAY ================= -->
+    <div class="search-overlay" aria-hidden="true">
+        <button type="button" class="search-close" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+        <form class="search-box" onsubmit="return false;">
+            <input type="search" placeholder="Type and hit enter..." aria-label="Search">
+            <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+    </div>
+
+    <!-- ================= DONATE MODAL ================= -->
+    <div class="modal fade" id="donateModal" tabindex="-1" aria-labelledby="donateModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="donateModalLabel"><i class="fa-solid fa-heart"></i> Make a Donation</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="donateForm" novalidate>
+                        <label class="form-label">Cause</label>
+                        <select class="form-select mb-3" id="donateCause">
+                            <option>Where it's needed most</option>
+                            <option>Education for Poor Children</option>
+                            <option>Clean Water for Villages</option>
+                            <option>Healthy Food for Hungry</option>
+                            <option>Medical Care for Villages</option>
+                            <option>Shelter for Homeless Families</option>
+                            <option>Support Orphan Children</option>
+                        </select>
+                        <label class="form-label">Choose Amount</label>
+                        <div class="amount-options mb-3">
+                            <button type="button" class="amount-btn" data-amount="10">$10</button>
+                            <button type="button" class="amount-btn active" data-amount="25">$25</button>
+                            <button type="button" class="amount-btn" data-amount="50">$50</button>
+                            <button type="button" class="amount-btn" data-amount="100">$100</button>
+                        </div>
+                        <div class="input-group mb-3">
+                            <span class="input-group-text">$</span>
+                            <input type="number" min="1" class="form-control" id="donateAmount" value="25" placeholder="Custom amount">
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-6"><input type="text" class="form-control" placeholder="Full Name" required></div>
+                            <div class="col-6"><input type="email" class="form-control" placeholder="Email" required></div>
+                        </div>
+                        <button type="submit" class="btn btn-theme w-100">Donate <span id="donateTotal">$25</span></button>
+                        <div class="form-msg donate-msg mt-3"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= VOLUNTEER MODAL ================= -->
+    <div class="modal fade" id="volunteerModal" tabindex="-1" aria-labelledby="volunteerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="volunteerModalLabel"><i class="fa-solid fa-people-group"></i> Become a Volunteer</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="volunteerForm" class="js-form" data-success="Thanks for applying! Our team will contact you soon." novalidate>
+                        <input type="text" class="form-control mb-3" placeholder="Full Name" required>
+                        <input type="email" class="form-control mb-3" placeholder="Email" required>
+                        <input type="tel" class="form-control mb-3" placeholder="Phone">
+                        <select class="form-select mb-3">
+                            <option>Area of interest</option>
+                            <option>Teaching</option>
+                            <option>Medical</option>
+                            <option>Fundraising</option>
+                            <option>Event support</option>
+                        </select>
+                        <button type="submit" class="btn btn-theme w-100">Submit Application</button>
+                        <div class="form-msg mt-3"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= LIGHTBOX / VIDEO ================= -->
+    <div class="modal fade" id="mediaModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content bg-transparent border-0">
+                <button type="button" class="btn-close btn-close-white ms-auto mb-2" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="media-holder"></div>
+                <div class="lb-caption"></div>
+                <button type="button" class="lb-nav lb-prev" aria-label="Previous image"><i class="fa-solid fa-angle-left"></i></button>
+                <button type="button" class="lb-nav lb-next" aria-label="Next image"><i class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-toast" role="status" aria-live="polite"><i class="fa-solid fa-circle-check"></i> <span class="ct-text">Added to cart.</span> <a href="cart.html">View Cart</a></div>
+
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>
